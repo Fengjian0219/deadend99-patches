@@ -1,0 +1,219 @@
+<resource check="ok" path480="gpemdps4" path720="gpemdps7" ver="1">
+
+<version>
+
+<node name="1" market="google" service="no"/>
+
+<node name="1" market="sk" service="ok"/>
+
+<node name="1" market="kt" service="ok"/>
+
+<node name="1" market="lg" service="ok"/>
+
+<node name="1" market="naver" service="no"/>
+
+<node name="2" market="google" service="no"/>
+
+<node name="2" market="sk" service="ok"/>
+
+<node name="2" market="kt" service="ok"/>
+
+<node name="2" market="lg" service="ok"/>
+
+<node name="2" market="naver" service="no"/>
+
+<node name="3" market="google" service="no"/>
+
+<node name="3" market="sk" service="ok"/>
+
+<node name="3" market="kt" service="ok"/>
+
+<node name="3" market="lg" service="ok"/>
+
+<node name="3" market="naver" service="no"/>
+
+<node name="4" market="google" service="no"/>
+
+<node name="4" market="sk" service="ok"/>
+
+<node name="4" market="kt" service="ok"/>
+
+<node name="4" market="lg" service="ok"/>
+
+<node name="4" market="naver" service="no"/>
+
+<node name="5" market="google" service="no"/>
+
+<node name="5" market="sk" service="ok"/>
+
+<node name="5" market="kt" service="ok"/>
+
+<node name="5" market="lg" service="ok"/>
+
+<node name="5" market="naver" service="no"/>
+
+<node name="6" market="google" service="no"/>
+
+<node name="6" market="sk" service="ok"/>
+
+<node name="6" market="kt" service="ok"/>
+
+<node name="6" market="lg" service="ok"/>
+
+<node name="6" market="naver" service="no"/>
+
+<node name="7" market="google" service="no"/>
+
+<node name="7" market="sk" service="ok"/>
+
+<node name="7" market="kt" service="ok"/>
+
+<node name="7" market="lg" service="ok"/>
+
+<node name="7" market="naver" service="ok"/>
+
+<node name="8" market="google" service="no"/>
+
+<node name="8" market="sk" service="ok"/>
+
+<node name="8" market="kt" service="ok"/>
+
+<node name="8" market="lg" service="ok"/>
+
+<node name="8" market="naver" service="ok"/>
+
+<node name="9" market="google" service="ok"/>
+
+<node name="9" market="sk" service="ok"/>
+
+<node name="9" market="kt" service="ok"/>
+
+<node name="9" market="lg" service="ok"/>
+
+<node name="9" market="naver" service="ok"/>
+
+<node name="10" market="google" service="ok"/>
+
+<node name="10" market="sk" service="ok"/>
+
+<node name="10" market="kt" service="ok"/>
+
+<node name="10" market="lg" service="ok"/>
+
+<node name="10" market="naver" service="ok"/>
+
+<node name="11" market="google" service="ok"/>
+
+<node name="11" market="sk" service="ok"/>
+
+<node name="11" market="kt" service="ok"/>
+
+<node name="11" market="lg" service="ok"/>
+
+<node name="11" market="naver" service="ok"/>
+
+<node name="12" market="google" service="ok"/>
+
+<node name="12" market="sk" service="ok"/>
+
+<node name="12" market="kt" service="ok"/>
+
+<node name="12" market="lg" service="ok"/>
+
+<node name="12" market="naver" service="ok"/>
+
+<node name="13" market="google" service="ok"/>
+
+<node name="13" market="sk" service="ok"/>
+
+<node name="13" market="kt" service="ok"/>
+
+<node name="13" market="lg" service="ok"/>
+
+<node name="13" market="naver" service="ok"/>
+
+<node name="14" market="google" service="ok"/>
+
+<node name="14" market="sk" service="ok"/>
+
+<node name="14" market="kt" service="ok"/>
+
+<node name="14" market="lg" service="ok"/>
+
+<node name="14" market="naver" service="ok"/>
+
+<node name="15" market="google" service="ok"/>
+
+<node name="15" market="sk" service="ok"/>
+
+<node name="15" market="kt" service="ok"/>
+
+<node name="15" market="lg" service="ok"/>
+
+<node name="15" market="naver" service="ok"/>
+
+<node name="16" market="google" service="ok"/>
+
+<node name="16" market="sk" service="ok"/>
+
+<node name="16" market="kt" service="ok"/>
+
+<node name="16" market="lg" service="ok"/>
+
+<node name="16" market="naver" service="ok"/>
+
+<node name="17" market="google" service="ok"/>
+
+<node name="17" market="sk" service="ok"/>
+
+<node name="17" market="kt" service="ok"/>
+
+<node name="17" market="lg" service="ok"/>
+
+<node name="17" market="naver" service="ok"/>
+
+<node name="18" market="google" service="ok"/>
+
+<node name="18" market="sk" service="ok"/>
+
+<node name="18" market="kt" service="ok"/>
+
+<node name="18" market="lg" service="ok"/>
+
+<node name="18" market="naver" service="ok"/>
+
+<node name="19" market="google" service="ok"/>
+
+<node name="19" market="sk" service="ok"/>
+
+<node name="19" market="kt" service="ok"/>
+
+<node name="19" market="lg" service="ok"/>
+
+<node name="19" market="naver" service="ok"/>
+
+<node name="20" market="google" service="ok"/>
+
+<node name="20" market="sk" service="ok"/>
+
+<node name="20" market="kt" service="ok"/>
+
+<node name="20" market="lg" service="ok"/>
+
+<node name="20" market="naver" service="ok"/>
+
+</version>
+
+<file res="720">
+
+<file name="pak.tsi" size ="25467830"/>
+
+</file>
+
+<file res="480">
+
+<file name="pak.tsi" size ="25467830"/>
+
+</file>
+
+</resource>
